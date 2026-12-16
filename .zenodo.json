@@ -1,0 +1,41 @@
+{
+  "title": "acbeam: A modular MATLAB library for frequency-domain acoustic beamforming with GPU acceleration",
+  "upload_type": "software",
+  "description": "<p>acbeam is a MATLAB library for frequency-domain acoustic beamforming with microphone arrays. It provides cross-spectral matrix estimation, convective steering vectors, conventional and dipole beamforming, point spread function normalization, ROI-integrated spectra, GPU acceleration with CPU fallback and resumable out-of-core file output.</p><p>acbeam is research software under active development (v0.x). Only the conventional beamforming pipeline has been validated, and interfaces may change between releases.</p><p>Developed by the FAATT Group (Flow, Aerodynamics, Aeroacoustics and Transition to Turbulence) at the Instituto Tecnológico de Aeronáutica (ITA), Brazil.</p>",
+  "creators": [
+    {
+      "name": "Cardoso, Widmark Kauê Silva",
+      "orcid": "0009-0002-3016-7023",
+      "affiliation": "Instituto Tecnológico de Aeronáutica (ITA)"
+    },
+    {
+      "name": "do Amaral, Filipe Ramos",
+      "orcid": "0000-0003-1158-3216",
+      "affiliation": "Instituto Tecnológico de Aeronáutica (ITA)"
+    }
+  ],
+  "contributors": [
+    {
+      "name": "Cavalieri, André Valdetaro Gomes",
+      "orcid": "0000-0003-4283-0232",
+      "affiliation": "Instituto Tecnológico de Aeronáutica (ITA)",
+      "type": "Supervisor"
+    },
+    {
+      "name": "de Araújo, Tiago Barbosa",
+      "orcid": "0000-0001-5749-2921",
+      "affiliation": "Instituto Tecnológico de Aeronáutica (ITA)",
+      "type": "Supervisor"
+    }
+  ],
+  "keywords": [
+    "acoustic beamforming",
+    "microphone array",
+    "aeroacoustics",
+    "cross-spectral matrix",
+    "GPU",
+    "MATLAB"
+  ],
+  "license": "other-nc",
+  "notes": "Non-commercial academic license adapted from the SPOD MATLAB license; see the LICENSE file. For commercial licensing, contact the authors. Supported by the São Paulo Research Foundation (FAPESP), grant 2025/04580-9 (Engineering Research Center for Aerial Mobility of the Future, FLYMOV)."
+}

@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use acbeam, please cite it using the metadata below."
+title: "acbeam: A modular MATLAB library for frequency-domain acoustic beamforming with GPU acceleration"
+type: software
+authors:
+  - given-names: Widmark Kauê Silva
+    family-names: Cardoso
+    orcid: "https://orcid.org/0009-0002-3016-7023"
+    affiliation: "Aeronautics Division, Instituto Tecnológico de Aeronáutica (ITA), São José dos Campos, Brazil"
+  - given-names: Filipe Ramos
+    name-particle: do
+    family-names: Amaral
+    orcid: "https://orcid.org/0000-0003-1158-3216"
+    affiliation: "Mechanical Engineering Division, Instituto Tecnológico de Aeronáutica (ITA), São José dos Campos, Brazil"
+repository-code: "https://github.com/FAATT-Group/acoustic-beamforming"
+license-url: "https://github.com/FAATT-Group/acoustic-beamforming/blob/main/LICENSE"
+version: 0.1.0
+keywords:
+  - acoustic beamforming
+  - microphone array
+  - aeroacoustics
+  - cross-spectral matrix
+  - GPU
+  - MATLAB
+abstract: >-
+  acbeam is a MATLAB library for frequency-domain acoustic beamforming with
+  microphone arrays. It provides cross-spectral matrix estimation, convective
+  steering vectors, conventional and dipole beamforming, point spread
+  function normalization, ROI-integrated spectra, GPU acceleration with CPU
+  fallback and resumable out-of-core file output.
